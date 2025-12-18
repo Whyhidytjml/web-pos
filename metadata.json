@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Artisan POS - Aesthetic Cafe Management",
+  "description": "A premium, minimalist Point of Sale system designed for aesthetic cafes, featuring interactive table maps, masonry-style menu grids, and a sophisticated kitchen display system.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
